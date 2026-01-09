@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #121212; /* dark background */
+  color: #fff;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #1c1c1c; /* dark gray bar */
+  border-bottom: 2px solid #ff9800; /* orange accent */
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu > li > a {
+  display: block;
+  padding: 15px 20px;
+  text-decoration: none;
+  color: #f5f5f5;
+  font-weight: bold;
+}
+
+.menu > li > a:hover {
+  color: #ff9800; /* orange hover effect */
+}
+
+/* Dropdown content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #222; /* dark dropdown background */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+  padding: 15px 10px;
+  z-index: 100;
+  min-width: 600px;
+  display: flex;
+  border-top: 2px solid #ff9800;
+}
+
+/* Columns inside dropdown */
+.column {
+  flex: 1;
+  padding: 10px 20px;
+}
+
+.column a {
+  display: block;
+  padding: 5px 0;
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.column a:hover {
+  background-color: #ff9800;
+  color: #121212;
+  padding-left: 6px;
+  border-radius: 3px;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
